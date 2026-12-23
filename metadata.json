@@ -1,0 +1,6 @@
+{
+  "name": "Asisten Dika",
+  "description": "Asisten pribadi lokal berbahasa Indonesia untuk mengelola uang, tagihan rutin, target tabungan, jadwal, tugas, cadangan otomatis, dan kunci aplikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
